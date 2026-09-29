@@ -99,14 +99,3 @@ An all-in-one offline solution for managing student records and dynamically gene
 - Tailwind CSS — UI styling
 
 ---
-
-## 📩 Contact
-
-Have questions or need help with setup?
-
-- Email us: info@devtros.com  
-- Website: Coming Soon
-
----
-
-© 2025 Devtros Technologies. All rights reserved.
